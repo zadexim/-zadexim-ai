@@ -1,0 +1,1 @@
+{"name":"zadexim-ai","version":"0.1.0","private":true,"type":"module","description":"Export operations toolkit and Claude-assisted writing prototype","scripts":{"start":"node --env-file-if-exists=.env server.mjs","test":"node --test"},"engines":{"node":">=22"}}
